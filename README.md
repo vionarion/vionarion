@@ -45,6 +45,7 @@
 
 | Project | What it is |
 |---|---|
+| [devops-mcp](https://github.com/vionarion/devops-mcp) | Go MCP server that gives AI agents **read-only** access to infrastructure: systemd, logs, disk, Docker, backups, HTTP probes. Allowlist, no shell, secret redaction, eval harness for agents on incident scenarios, Prometheus metrics, CI |
 | [docker-apps](https://github.com/vionarion/docker-apps) | My self-hosted apps on a VPS: Docker Compose behind Traefik with automatic HTTPS, healthchecks, memory limits, CI checks (compose validation + gitleaks secret scan) |
 | [go-projects](https://github.com/vionarion/go-projects) | Go: URL shortener on Fiber + Redis (expiry, per-IP rate limit, distroless image, Docker Compose), stdlib JSON API; tests and CI with race detector, image build and gitleaks |
 | [telegram-timer-bot](https://github.com/vionarion/telegram-timer-bot) | Telegram timer bot in Go: SQLite persistence (timers survive restarts), Prometheus metrics, healthchecks, graceful shutdown, distroless non-root read-only container, CI |
