@@ -15,7 +15,7 @@
 - Moved **40+ services to Kubernetes** (Deckhouse) and cut deploy time **from 40 to 7 minutes**
 - Highly available PostgreSQL with **Patroni**, secrets and access control with **Vault**, monitoring and alerting that wakes the right person
 - Radio technician by education: I like it when software and hardware work together (**ESP32** projects)
-- Building **KAI** (kaiagent.ru): a Telegram AI-agent service. I run its infrastructure and security myself: backups, monitoring, rollback on failed releases
+- Building **KAI**: a Telegram AI-agent service. I run its infrastructure and security myself: backups, monitoring, rollback on failed releases
 
 ### 🛠 Tech stack
 
