@@ -50,7 +50,7 @@
 |---|---|
 | [agent-harness](https://github.com/vionarion/agent-harness) | A minimal AI agent harness in Go, built from scratch: provider interface with streaming, tool-calling loop with a step cap, file/shell tools confined to a workspace, permission policy (deny/allow/ask), resumable sessions, Docker, CI. Tested with a fake provider |
 | [devops-mcp](https://github.com/vionarion/devops-mcp) | Go MCP server that gives AI agents **read-only** access to infrastructure: systemd, logs, disk, Docker, backups, HTTP probes. Allowlist, no shell, secret redaction, eval harness for agents on incident scenarios, Prometheus metrics, CI |
-| LangGraph on-call agent *(coming soon)* | Incident-triage agent on LangGraph: stateful graph, human approval before risky actions, checkpoints, evaluation on incident scenarios |
+| [langgraph-oncall-agent](https://github.com/vionarion/langgraph-oncall-agent) | Incident-triage agent on LangGraph: tool-calling loop, human approval (`interrupt`/`Command(resume=...)`) before risky actions, SQLite checkpoints, optional Langfuse tracing, evaluated against real OpenRouter models -- Python companion to agent-harness (Go) |
 | [go-projects](https://github.com/vionarion/go-projects) | Go: URL shortener on Fiber + Redis (expiry, per-IP rate limit, distroless image), stdlib JSON API; tests and CI with race detector and gitleaks |
 | [telegram-timer-bot](https://github.com/vionarion/telegram-timer-bot) | Telegram bot in Go: SQLite persistence, Prometheus metrics, graceful shutdown, distroless non-root container, CI |
 | [docker-apps](https://github.com/vionarion/docker-apps) | Self-hosted apps on a VPS: Docker Compose behind Traefik with automatic HTTPS, healthchecks, CI checks |
