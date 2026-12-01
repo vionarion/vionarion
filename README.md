@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vyacheslav Komissarov 👋</h1>
-<h3 align="center">DevOps / DevSecOps Engineer · Kubernetes · CI/CD · Observability</h3>
+<h3 align="center">AI Agent Engineer · Agent infrastructure · LLM tooling · 6 years of DevOps</h3>
 
 <p align="center">
   <a href="https://t.me/workkvd"><img src="https://img.shields.io/badge/Telegram-@workkvd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
@@ -11,11 +11,12 @@
 
 ### 🧑‍💻 About me
 
-- **6 years in DevOps**, from product teams to a major bank
-- Moved **40+ services to Kubernetes** (Deckhouse) and cut deploy time **from 40 to 7 minutes**
-- Highly available PostgreSQL with **Patroni**, secrets and access control with **Vault**, monitoring and alerting that wakes the right person
-- Radio technician by education: I like it when software and hardware work together (**ESP32** projects)
-- Building **KAI**: a Telegram AI-agent service. I run its infrastructure and security myself: backups, monitoring, rollback on failed releases
+- I build **AI agents that do real work** (on-call, support, releases, lead intake) and the infrastructure that makes them safe to run
+- **6 years in DevOps**, from product teams to a major bank: moved **40+ services to Kubernetes** and cut deploy time **from 40 to 7 minutes**. That background is why my agents come with read-only tools, permission checks, audit trails, backups and rollback
+- Built **KAI**: a Telegram AI-agent service in production. I run its infrastructure and security myself
+- Run my own Telegram assistant: voice commands, scheduled agents, automatic rollback of broken releases
+- Radio technician by education: I like it when software and hardware work together (**ESP32**)
+- Learning in public: English B1 → B2, LangGraph, agent evaluation
 
 ### 🛠 Tech stack
 
@@ -36,6 +37,8 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white">
@@ -45,8 +48,12 @@
 
 | Project | What it is |
 |---|---|
+| [agent-harness](https://github.com/vionarion/agent-harness) | A minimal AI agent harness in Go, built from scratch: provider interface with streaming, tool-calling loop with a step cap, file/shell tools confined to a workspace, permission policy (deny/allow/ask), resumable sessions, Docker, CI. Tested with a fake provider |
 | [devops-mcp](https://github.com/vionarion/devops-mcp) | Go MCP server that gives AI agents **read-only** access to infrastructure: systemd, logs, disk, Docker, backups, HTTP probes. Allowlist, no shell, secret redaction, eval harness for agents on incident scenarios, Prometheus metrics, CI |
-| [docker-apps](https://github.com/vionarion/docker-apps) | My self-hosted apps on a VPS: Docker Compose behind Traefik with automatic HTTPS, healthchecks, memory limits, CI checks (compose validation + gitleaks secret scan) |
-| [go-projects](https://github.com/vionarion/go-projects) | Go: URL shortener on Fiber + Redis (expiry, per-IP rate limit, distroless image, Docker Compose), stdlib JSON API; tests and CI with race detector, image build and gitleaks |
-| [telegram-timer-bot](https://github.com/vionarion/telegram-timer-bot) | Telegram timer bot in Go: SQLite persistence (timers survive restarts), Prometheus metrics, healthchecks, graceful shutdown, distroless non-root read-only container, CI |
-| AI assistant platform *(private)* | Self-hosted Telegram assistant: voice commands, scheduled agents, nightly cloud backups, automatic rollback of broken releases via systemd |
+| LangGraph on-call agent *(coming soon)* | Incident-triage agent on LangGraph: stateful graph, human approval before risky actions, checkpoints, evaluation on incident scenarios |
+| [go-projects](https://github.com/vionarion/go-projects) | Go: URL shortener on Fiber + Redis (expiry, per-IP rate limit, distroless image), stdlib JSON API; tests and CI with race detector and gitleaks |
+| [telegram-timer-bot](https://github.com/vionarion/telegram-timer-bot) | Telegram bot in Go: SQLite persistence, Prometheus metrics, graceful shutdown, distroless non-root container, CI |
+| [docker-apps](https://github.com/vionarion/docker-apps) | Self-hosted apps on a VPS: Docker Compose behind Traefik with automatic HTTPS, healthchecks, CI checks |
+| [terraform-lab](https://github.com/vionarion/terraform-lab) | Terraform for a k3s lab and the same approach on AWS via LocalStack |
+| KAI and AI assistant platform *(private)* | Production Telegram AI agents; self-hosted assistant with scheduled agents, nightly encrypted backups, automatic rollback |
+
