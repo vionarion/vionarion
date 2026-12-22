@@ -12,8 +12,8 @@
 ### 🧑‍💻 About me
 
 - I build **AI agents that do real work** (on-call, support, releases, lead intake) and the infrastructure that makes them safe to run
-- **6 years in DevOps**, from product teams to a major bank: moved **40+ services to Kubernetes** and cut deploy time **from 40 to 7 minutes**. That background is why my agents come with read-only tools, permission checks, audit trails, backups and rollback
-- Built **KAI**: a Telegram AI-agent service in production. I run its infrastructure and security myself
+- **6 years in DevOps**, from product teams to a major bank: moved **40+ services to Kubernetes** and cut deploy time **from 40 to 10 minutes**. That background is why my agents come with read-only tools, permission checks, audit trails, backups and rollback
+- Built **KAI**: a Telegram AI-agent service, now in a pilot with real users. I run its infrastructure and security myself
 - Run my own Telegram assistant: voice commands, scheduled agents, automatic rollback of broken releases
 - Radio technician by education: I like it when software and hardware work together (**ESP32**)
 - Learning in public: English B1 → B2, LangGraph, agent evaluation
@@ -50,7 +50,7 @@
 |---|---|
 | [agent-harness](https://github.com/vionarion/agent-harness) | A minimal AI agent harness in Go, built from scratch: provider interface with streaming, tool-calling loop with a step cap, file/shell tools confined to a workspace, permission policy (deny/allow/ask), resumable sessions, Docker, CI. Tested with a fake provider |
 | [llm-gateway](https://github.com/vionarion/llm-gateway) | OpenAI-compatible LLM gateway in Go: model fallback chains, retries, per-key rate limits and daily/monthly cost caps, response cache, streaming, Prometheus + Grafana, load-tested, CI with Trivy |
-| [incident-agent](https://github.com/vionarion/incident-agent) | Kubernetes incident agent: read-only MCP tools (namespace allowlist, redacted output), 9 reproducible failure scenarios, scored eval across several models with cost per run |
+| [incident-agent](https://github.com/vionarion/incident-agent) | Kubernetes incident agent: read-only MCP tools (namespace allowlist, redacted output), 9 reproducible failure scenarios, scored eval on two models with cost per run |
 | [devops-mcp](https://github.com/vionarion/devops-mcp) | Go MCP server that gives AI agents **read-only** access to infrastructure: systemd, logs, disk, Docker, backups, HTTP probes. Allowlist, no shell, secret redaction, eval harness for agents on incident scenarios, Prometheus metrics, CI |
 | [langgraph-oncall-agent](https://github.com/vionarion/langgraph-oncall-agent) | Incident-triage agent on LangGraph: tool-calling loop, human approval (`interrupt`/`Command(resume=...)`) before risky actions, SQLite checkpoints, optional Langfuse tracing, evaluated against real OpenRouter models -- Python companion to agent-harness (Go) |
 | [go-projects](https://github.com/vionarion/go-projects) | Go: URL shortener on Fiber + Redis (expiry, per-IP rate limit, distroless image), stdlib JSON API; tests and CI with race detector and gitleaks |
